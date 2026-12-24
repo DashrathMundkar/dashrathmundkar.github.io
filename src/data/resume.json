@@ -14,6 +14,19 @@
   "experience": [
     {
       "company": "NTT DATA DACH",
+      "role": "Cloud Solution Delivery Advisor",
+      "dates": "September 2026 - Present",
+      "location": "Pune City, Maharashtra, India · Remote",
+      "bullets": [
+        "Engineered GitOps-based continuous delivery on Azure Kubernetes Service (AKS) using ArgoCD, Helm, and sync waves, enabling automated, ordered, and consistent deployments of 15+ microservices.",
+        "Implemented centralized secrets management using Azure Key Vault and External Secrets Operator, eliminating hard-coded credentials and strengthening security and compliance across all environments.",
+        "Established observability as code by managing Datadog monitors and dashboards in Terraform with GitHub Actions–driven plan reviews, ensuring auditable, repeatable, and drift-free monitoring, including proactive secret-expiry alerting.",
+        "Leading infrastructure and application environment management, driving tooling improvements, and introducing modern technologies to optimize development and operational workflows.",
+        "Introducing AI-driven engineering practices by integrating AI-powered tools and MCP servers into project workflows to enhance automation, efficiency, and developer productivity."
+      ]
+    },
+    {
+      "company": "NTT DATA DACH",
       "role": "Lead Technical Consultant",
       "dates": "March 2019 - August 2026",
       "location": "Munich",
