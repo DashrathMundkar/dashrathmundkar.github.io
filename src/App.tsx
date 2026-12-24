@@ -1052,18 +1052,8 @@ export default function App() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-3xl mx-auto">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-2xl mx-auto">
                   {[
-                    {
-                      name: "X (Twitter)",
-                      description: "Follow for DevOps insights and tech updates",
-                      url: "https://x.com/dashmundkar",
-                      icon: Github, // Using Github icon as placeholder, could use custom
-                      color: "from-black to-slate-800",
-                      lightColor: "from-slate-900 to-slate-800",
-                      hoverBorder: "hover:border-black/50",
-                      hoverShadow: "hover:shadow-[0_0_30px_rgba(0,0,0,0.2)]"
-                    },
                     {
                       name: "LinkedIn",
                       description: "Connect professionally",
@@ -1116,8 +1106,7 @@ export default function App() {
                             : 'bg-slate-100 group-hover:bg-slate-200'
                         } transition-colors`}>
                           <social.icon className={`w-6 h-6 ${
-                            index === 0 ? 'text-black' :
-                            index === 1 ? 'text-blue-600' :
+                            index === 0 ? 'text-blue-600' :
                             'text-gray-800'
                           }`} />
                         </div>
