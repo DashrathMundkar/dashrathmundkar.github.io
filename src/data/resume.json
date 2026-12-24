@@ -15,9 +15,17 @@
     {
       "company": "NTT DATA DACH",
       "role": "Lead Technical Consultant",
-      "dates": "July 2022 - Present",
+      "dates": "March 2019 - August 2026",
       "location": "Munich",
       "bullets": [
+        "Enabled 250+ developers across multiple teams through robust CI/CD infrastructure, ensuring seamless development and issue-free software delivery.",
+        "Designed and supported CI/CD pipelines using AWS, Jenkins, GitLab, ArgoCD, Helm, Docker, Kubernetes/OpenShift, RHEL, SonarQube, Artifactory, and Groovy.",
+        "Built containerized applications and custom Docker images; automated build and deployment using Jenkins, Maven, and Bash.",
+        "Installed, configured, and maintained CI/CD, automation, and configuration management tools.",
+        "Automated infrastructure and deployments using Docker, Kubernetes, and OpenShift.",
+        "Implemented monitoring and observability with Prometheus and Grafana.",
+        "Improved CI/CD automation, scalability, and deployment reliability.",
+        "Led application and CI/CD infrastructure migration from on-premises to AWS cloud.",
         "Led the design, provisioning, and management of cloud infrastructure on Azure using Infrastructure as Code (Terraform), ensuring scalability, security, and high availability and onboarded project on the azure environment.",
         "Planned and delivered application and database migration strategies, ensuring minimal downtime and business continuity.",
         "Designed, implemented, and maintained enterprise-grade CI/CD platforms using Jenkins, GitHub, ArgoCD, Helm, Docker, SonarQube, Artifactory, and Groovy, enabling fully automated build and deployment pipelines.",
@@ -29,23 +37,6 @@
         "Guided and mentored cross-functional teams across multiple projects, promoting DevOps best practices and cloud-native adoption.",
         "Improved cost optimisation of infrastructure by choosing right fit model by considering the requirements.",
         "Acted as a DevOps coach and technical advisor to clients, aligning cloud and DevOps solutions with business and enterprise requirements."
-      ]
-    },
-    {
-      "company": "NTT DATA DACH",
-      "role": "Senior Technical Consultant",
-      "dates": "March 2019 - July 2022",
-      "location": "Munich",
-      "bullets": [
-        "Enabled 250+ developers across multiple teams through robust CI/CD infrastructure, ensuring seamless development and issue-free software delivery.",
-        "Designed and supported CI/CD pipelines using AWS, Jenkins, GitLab, ArgoCD, Helm, Docker, Kubernetes/OpenShift, RHEL, SonarQube, Artifactory, Groovy.",
-        "Built containerized applications and custom Docker images; automated build and deployment using Jenkins, Maven, Bash.",
-        "Installed, configured, and maintained CI/CD, automation, and configuration management tools.",
-        "Automated infrastructure and deployments using Docker, Kubernetes, and OpenShift.",
-        "Implemented monitoring and observability with Prometheus and Grafana.",
-        "Improved CI/CD automation, scalability, and deployment reliability.",
-        "Led application and CI/CD infrastructure migration from on-premises to AWS cloud.",
-        "Provided DevOps coaching and best-practice guidance to teams and clients."
       ]
     },
     {
